@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)"><title>Harga &amp; Stok BBLM</title>
+<meta name="claude:search" content="Daftar harga karton, harga per pcs, isi karton dan stok produk toko BBLM. Ketik nama produk di kolom pencarian untuk menemukannya, lalu tambahkan ke keranjang belanja dalam satuan karton untuk melihat total harga. Menampilkan promo hadiah mingguan yang aktif sesuai tanggal dan menghitung hadiahnya di keranjang. Tampilan ringkas untuk HP, mirip price checker atau katalog grosir.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<div class="top"><div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><div class="tt"><h1>Harga &amp; stok BBLM</h1><div id="info"></div></div></div>
+<div class="sb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Cari produk, mis. kapal api 23" autocomplete="off" aria-label="Cari produk"></div>
+<div class="bar"><label class="sw"><input type="checkbox" id="hide0"><span>Sembunyikan stok 0</span></label></div>
+<nav><button data-t="p" class="on">Produk</button><button data-t="k">Keranjang <span id="kc" class="bd">0</span></button></nav>
+</header>
+<main id="list"></main>
+<main id="cart" hidden></main>
+<div id="tot" hidden><div class="tr tdr" id="tgw" hidden><span>Hadiah promo</span><span id="tg"></span></div><div class="tr tdr" id="tdw" hidden><span>Diskon promo</span><span id="td"></span></div><div class="tr"><span id="tj"></span><b id="tp"></b></div><div class="ac"><button id="cp">Salin daftar</button><button id="cl">Kosongkan</button></div></div>
+<div id="msg" role="status"></div>
+<script src="data.js"></script>
+<script src="app.js"></script></body></html>
